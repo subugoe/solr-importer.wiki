@@ -1,0 +1,26 @@
+general-purpose importer
+
+- can be used as a tool
+-- web GUI
+-- can get source files from git repo
+-- two solr servers (staging, live)
+-- button for core swapping for live server
+-- sends log as email(s)
+-- implemented steps:
+--- 10s sleeping
+--- imports SolrXML files from a local dir to Solr
+--- core swap
+
+- is also a framework
+-- implement own steps
+-- eg: transformation, tests
+
+- technical
+-- built with Gradle
+-- must be a subproject in subfolder (git in git)
+-- inherit from step
+-- own Solr config, schema
+-- Spring's context.xml in plugin project vs context-default.xml
+-- two modules: core, web
+-- plugin must be built with Gradle dependency to 'core'
+-- importer must be executed with plugin jar in classpath
