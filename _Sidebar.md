@@ -2,6 +2,6 @@
 
 [[Overview]]
 
-[[Modules]]
-* [[Core module]]
-* [[Web module]]
+[[Components]]
+* [[Web component]]
+* [[Core component]]
