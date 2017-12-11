@@ -1,19 +1,31 @@
+compiling
+- java
+- gradle
+
+starting
+- .jar file
+- web application on port 8080
+
 general-purpose importer
 
 - can be used as a tool
+- main purpose: used as a framework
 -- web GUI
 -- can get source files from git repo
 -- two solr servers (staging, live)
 -- button for core swapping for live server
 -- sends log as email(s)
--- implemented steps:
+-- implemented steps, use config as example:
 --- 10s sleeping
 --- imports SolrXML files from a local dir to Solr
 --- core swap
-
-- is also a framework
 -- implement own steps
--- eg: transformation, tests
+--- eg: transformation, tests
+
+- project description
+
+- step descriptions
+
 
 - technical
 -- built with Gradle
@@ -22,5 +34,8 @@ general-purpose importer
 -- own Solr config, schema
 -- Spring's context.xml in plugin project vs context-default.xml
 -- two modules: core, web
+-- dependencies
+--- compile-time: plugin->core, web->core
+--- runtime: web->plugin
 -- plugin must be built with Gradle dependency to 'core'
 -- importer must be executed with plugin jar in classpath
