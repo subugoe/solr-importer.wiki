@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="14.2">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>50</x>
+      <y>30</y>
+      <w>520</w>
+      <h>360</h>
+    </coordinates>
+    <panel_attributes>symbol=component
+Core functions</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>210</x>
+      <y>280</y>
+      <w>220</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>symbol=component
+Dependency Injection
+Container
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>380</x>
+      <y>80</y>
+      <w>140</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>File System Access
+-</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>380</x>
+      <y>180</y>
+      <w>140</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>Logging
+-</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>60</x>
+      <y>80</y>
+      <w>140</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>Git Access
+-</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>60</x>
+      <y>180</y>
+      <w>140</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>Mailing
+-</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>220</x>
+      <y>180</y>
+      <w>140</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>Solr Access
+-</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>220</x>
+      <y>80</y>
+      <w>140</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>Environment Access
+-</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>
