@@ -5,9 +5,9 @@
     <id>UMLGeneric</id>
     <coordinates>
       <x>110</x>
-      <y>150</y>
+      <y>170</y>
       <w>240</w>
-      <h>70</h>
+      <h>60</h>
     </coordinates>
     <panel_attributes>symbol=component
 Core functions</panel_attributes>
@@ -31,7 +31,7 @@ Web UI</panel_attributes>
       <x>90</x>
       <y>30</y>
       <w>280</w>
-      <h>210</h>
+      <h>220</h>
     </coordinates>
     <panel_attributes>symbol=component
 fg=blue
@@ -43,11 +43,12 @@ Importer</panel_attributes>
     <coordinates>
       <x>220</x>
       <y>110</y>
-      <w>30</w>
-      <h>60</h>
+      <w>60</w>
+      <h>80</h>
     </coordinates>
-    <panel_attributes>lt=-&gt;</panel_attributes>
-    <additional_attributes>10.0;10.0;10.0;40.0</additional_attributes>
+    <panel_attributes>lt=-&gt;
+uses</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
   </element>
   <element>
     <id>UMLGeneric</id>
@@ -68,31 +69,33 @@ mail server</panel_attributes>
     <id>UMLGeneric</id>
     <coordinates>
       <x>450</x>
-      <y>130</y>
+      <y>140</y>
       <w>200</w>
       <h>60</h>
     </coordinates>
     <panel_attributes>symbol=component
 fg=red
-Solr</panel_attributes>
+Solr
+(e. g. Live)</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
       <x>210</x>
-      <y>210</y>
-      <w>30</w>
-      <h>90</h>
+      <y>220</y>
+      <w>60</w>
+      <h>80</h>
     </coordinates>
-    <panel_attributes>lt=&lt;-&gt;</panel_attributes>
-    <additional_attributes>10.0;10.0;10.0;70.0</additional_attributes>
+    <panel_attributes>lt=-&gt;
+uses</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
       <x>340</x>
-      <y>150</y>
+      <y>160</y>
       <w>130</w>
       <h>60</h>
     </coordinates>
@@ -103,24 +106,26 @@ Solr</panel_attributes>
     <id>UMLGeneric</id>
     <coordinates>
       <x>450</x>
-      <y>200</y>
+      <y>210</y>
       <w>200</w>
       <h>60</h>
     </coordinates>
     <panel_attributes>symbol=component
 fg=red
-Solr</panel_attributes>
+Solr
+(e. g. Staging)</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
       <x>340</x>
-      <y>190</y>
+      <y>200</y>
       <w>130</w>
       <h>60</h>
     </coordinates>
-    <panel_attributes>lt=-&gt;</panel_attributes>
+    <panel_attributes>lt=-&gt;
+imports</panel_attributes>
     <additional_attributes>10.0;10.0;110.0;40.0</additional_attributes>
   </element>
 </diagram>
