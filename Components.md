@@ -1,3 +1,5 @@
+Here you can see an overview of the inner components of the importer and their connections to the outside. In the subsections, the components are described in more detail.
+
 [[images/importer-components.png]]
 
 The web component contains a user interface. Here, the user can prepare and start the importing process.
