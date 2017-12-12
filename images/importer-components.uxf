@@ -56,13 +56,14 @@ uses</panel_attributes>
       <x>90</x>
       <y>280</y>
       <w>270</w>
-      <h>90</h>
+      <h>110</h>
     </coordinates>
     <panel_attributes>symbol=artifact
 System environment,
 Git repository,
 file system,
-mail server</panel_attributes>
+mail server,
+project-specific plugin</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
