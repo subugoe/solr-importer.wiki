@@ -6,4 +6,6 @@ The necessary data to access the Git repository is also stored in environment va
 
 When the user starts the importing process, several things come into motion. All the actions, warnings, and errors of the importing process are logged into a local file. In the end, the contents of this file are sent to the given email address. During the importing process, the dependency injection container is started. It is responsible to load the actual importer steps which are then executed in a sequence.
 
+Here you can see a more detailed view of the DI container.
+
 [[images/di-container.png]]
