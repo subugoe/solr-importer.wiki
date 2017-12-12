@@ -3,5 +3,5 @@
 [[Overview]]
 
 [[Components]]
-* [[Web component]]
+* [[Web UI]]
 * [[Core component]]
