@@ -4,8 +4,13 @@ All the configuration of the importer must be made using system environment vari
 
 The necessary data to access the Git repository is also stored in environment variables. In the first step when the importer program is executed, the local Git repository is automatically updated. All the necessary information that needs to be shown to the user is delivered to the user interface.
 
-When the user starts the importing process, several things come into motion. All the actions, warnings, and errors of the importing process are logged into a local file. In the end, the contents of this file are sent to the given email address. During the importing process, the dependency injection (DI) container is started. It is responsible to load the actual importer steps which are then executed in a sequence.
+When the user starts the importing process, several things come into motion. All the actions, warnings, and errors of the importing process are logged into a local file. In the end, the contents of this file are sent to the given email address. During the importing process, the dependency injection (DI) container is started. It is responsible for loading the actual importer steps which are then executed in a sequence.
 
 Here you can see a more detailed view of the DI container.
 
 [[images/di-container.png]]
+
+Classes that have been loaded into the DI container are called beans. Each bean contains one importer step. The references to actual classes and their execution order are defined in the beans configuration file. The Solr importer has a configuration file which is read by default, i. e. when there is no project-specific plugin available. The default file defines some basic importer steps:
+
+* A waiting period of 10 seconds. This one has proven itself useful, because the user sometimes realizes having clicked the "import" button by mistake or too soon. With this step, the user has a chance to cancel the import process, before it really begins.
+* Uploading files from a local folder to a Solr server.
