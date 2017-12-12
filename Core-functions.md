@@ -14,3 +14,4 @@ Classes that have been loaded into the DI container are called beans. Each bean 
 
 * A waiting period of 10 seconds. This one has proven itself useful, because the user sometimes realizes having clicked the "import" button by mistake or too soon. With this step, the user has a chance to cancel the import process, before it really begins.
 * Uploading files from a local folder to a Solr server.
+* Swapping two cores in a Solr server. It is common to first upload the Solr files to one core that is not online. Only after a successful upload should this core go online. This way, you can make sure that your Solr server does not go offline for long time periods. Also, the fact that this is the last importer step means that the user can cancel the import process in any preceding step without affecting the current online core (and its index).
