@@ -4,4 +4,4 @@
 
 [[Components]]
 * [[Web UI]]
-* [[Core component]]
+* [[Core functions]]
